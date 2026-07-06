@@ -6,7 +6,7 @@
  */
 import type { AnalisisNombre, ReduccionResult } from './gematria';
 import type { DiaSemanaInfo, FechaHebreaInfo } from './fecha';
-import { SEFIRA_POR_NUMERO } from './correspondencias';
+import { SEFIRA_POR_NUMERO, LETRA_POR_NUMERO } from './correspondencias';
 import significados from '../data/significados.json';
 
 export interface AnalisisCompleto {
@@ -46,6 +46,22 @@ const SEFIROT = significados.sefirot as unknown as Record<string, { cualidad: st
 const DIAS_SEMANA = significados.diasSemana as unknown as Record<string, { nombre: string; texto: string }>;
 const MESES_HEBREOS = significados.mesesHebreos as unknown as Record<string, { texto: string; signo: string }>;
 const FESTIVIDADES = significados.festividades as unknown as Record<string, { texto: string }>;
+const LETRAS = significados.letras as unknown as Record<
+  string,
+  { simbolo: string; valor: number; significado: string }
+>;
+
+const NOMBRE_LETRA: Record<string, string> = {
+  alef: 'Álef',
+  bet: 'Bet',
+  guimel: 'Guímel',
+  dalet: 'Dálet',
+  hei: 'Hei',
+  vav: 'Vav',
+  zain: 'Záin',
+  jet: 'Jet',
+  tet: 'Tet',
+};
 
 function normalizarClave(s: string): string {
   return s
@@ -93,6 +109,13 @@ function seccionCaminoDeVida(camino: ReduccionResult): Seccion {
   const parrafos = [`Tu camino de vida es ${camino.final}.`];
   if (entrada) {
     parrafos.push(`${entrada.titulo}: ${entrada.esencia}`, `Consejo: ${entrada.consejo}`);
+  }
+  const claveLetra = LETRA_POR_NUMERO[camino.final];
+  const infoLetra = claveLetra ? LETRAS[claveLetra] : undefined;
+  if (claveLetra && infoLetra) {
+    parrafos.push(
+      `Letra hebrea asociada: ${NOMBRE_LETRA[claveLetra] ?? claveLetra} (${infoLetra.simbolo}). ${infoLetra.significado}`
+    );
   }
   return { titulo: 'Tu camino de vida', parrafos };
 }

@@ -43,6 +43,11 @@ describe('lectura: fixture "Mario Hernán Araya Romero, 02-12-1983, 03:33" (spec
     expect(textoCompleto).toContain('Hod');
   });
 
+  it('incluye la letra hebrea asociada al camino de vida (Jet, final=8)', () => {
+    expect(textoCompleto).toContain('Jet');
+    expect(textoCompleto).toContain('ח');
+  });
+
   it('incluye viernes (día de la semana)', () => {
     expect(textoCompleto).toContain('viernes');
   });
