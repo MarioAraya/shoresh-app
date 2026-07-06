@@ -16,7 +16,7 @@ Preguntas para Mario. Claude Code: agrega aquí toda duda que encuentres durante
 - Contexto: se necesita nombre para título, carta compartible y dominio.
 - Decisión tomada (default): "Shoresh" (raíz) como placeholder.
 - Alternativas: Guematria.app, MiNumeroHebreo, Shoresh, otro. Revisar disponibilidad de dominio .cl / .app.
-- Respuesta de Mario: (pendiente)
+- Respuesta de Mario: Shoresh
 
 ## Q-002: ¿Las partículas del nombre suman al total?
 - Contexto: "de las" en "Rossanna de las Mercedes". Spec 02 dice que SÍ suman (marcadas atenuadas).
@@ -46,4 +46,15 @@ Preguntas para Mario. Claude Code: agrega aquí toda duda que encuentres durante
 - Contexto: sin backend, pero medir uso ayuda a iterar.
 - Decisión tomada (default): ninguno en V1.
 - Alternativas: Plausible o Umami (privacy-friendly) en V1.1.
+- Respuesta de Mario: (pendiente)
+
+## Q-007: Fixtures de referencia de spec 01 no calzan con la implementación
+- Contexto: la spec 01 (tabla "fixtures de referencia") da 7 valores de guematria. Los 5 obligatorios (Mario, Carolina, Romero, Ávila, Paola) calzan exacto con las reglas implementadas en `translit.ts`. De los 7 de referencia, solo 2 calzan: Hernán (305=305) y Cofré (391=391). Los otros 5 difieren:
+  - Araya: referencia 217, calculado 216
+  - Rossanna: referencia 661, calculado 321 (la regla de colapsar dobles `ss`→`s` antes de mapear reduce mucho el valor; sin colapsar tendría una ס extra = +60, aún no cierra los ~340 de diferencia)
+  - Mercedes: referencia 318, calculado 360
+  - Mardones: referencia 360, calculado 356
+  - Catalina: referencia 204, calculado 595 (la mayor discrepancia; con las reglas actuales el mínimo posible para C-A-T-A-L-I-N-A ya supera 204 solo con ק+ת, por lo que 204 no es alcanzable con la tabla de consonantes documentada)
+- Decisión tomada (default): NO se ajustaron las reglas de consonantes para forzar estos 5 valores (la spec solo autoriza ajustar reglas de vocales para los 5 fixtures obligatorios, no reglas de consonantes para los de referencia). Los 5 tests quedan `.todo` con el valor calculado anotado; los 2 que coinciden (Hernán, Cofré) se promovieron a test real.
+- Alternativas: revisar si la tabla de referencia usa una convención de guematria distinta (ej. mispar katan, milui, o variantes sonoras/sordas de c/s/n) y ajustar `docs/DECISIONS.md` + spec 01 si Mario confirma cuál.
 - Respuesta de Mario: (pendiente)
