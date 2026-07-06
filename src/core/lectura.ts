@@ -6,6 +6,7 @@
  */
 import type { AnalisisNombre, ReduccionResult } from './gematria';
 import type { DiaSemanaInfo, FechaHebreaInfo } from './fecha';
+import { SEFIRA_POR_NUMERO } from './correspondencias';
 import significados from '../data/significados.json';
 
 export interface AnalisisCompleto {
@@ -45,18 +46,6 @@ const SEFIROT = significados.sefirot as unknown as Record<string, { cualidad: st
 const DIAS_SEMANA = significados.diasSemana as unknown as Record<string, { nombre: string; texto: string }>;
 const MESES_HEBREOS = significados.mesesHebreos as unknown as Record<string, { texto: string; signo: string }>;
 const FESTIVIDADES = significados.festividades as unknown as Record<string, { texto: string }>;
-
-const SEFIRA_POR_NUMERO: Record<number, string> = {
-  1: 'keter',
-  2: 'jojma',
-  3: 'bina',
-  4: 'jesed',
-  5: 'gevura',
-  6: 'tiferet',
-  7: 'netzaj',
-  8: 'hod',
-  9: 'yesod',
-};
 
 function normalizarClave(s: string): string {
   return s

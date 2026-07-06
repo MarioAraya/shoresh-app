@@ -19,3 +19,11 @@ ADRs cortos: contexto, decisión, consecuencia. Uno por decisión de arquitectur
 **Decisión:** `rr`, `ss`, `nn`, `cc` se colapsan a una sola consonante antes de la fase de mapeo letra a letra. `ll` se mantiene como dígrafo propio (mapea a לי, lamed+yud) porque fonéticamente no es una doble simple sino un sonido distinto en la mayoría de variantes del castellano.
 
 **Consecuencia:** reduce el valor de guematria de palabras con dobles (ej. "Rossanna") por debajo de lo que da la tabla de referencia de spec 01 (ver Q-007). No se revirtió esta regla porque los 5 fixtures obligatorios no tienen dobles y no se ven afectados; el impacto queda acotado a los fixtures de referencia, ya marcados `.todo`.
+
+## ADR-003: La carta compartible destaca la sefirá y letra del camino de vida, no del nombre
+
+**Contexto:** spec 05 pide que `<CartaSVG>` destaque "la sefirá del usuario" y una "letra hebrea asociada", pero no especifica si estas se derivan del número de nombre o del camino de vida (ambos números 1-9 con sefirá asociada, ver spec 00/04).
+
+**Decisión:** se usa el camino de vida como "número principal" para elegir la sefirá y la letra destacadas en la carta (`src/core/carta.ts`), por ser el número central de la numerología clásica (equivalente al "life path number"). El número de nombre se muestra igualmente en la carta, pero sin sefirá/letra propia.
+
+**Consecuencia:** decisión reversible sin tocar la UI: si Mario prefiere que la carta destaque la sefirá del nombre en vez de la del camino, alcanza con cambiar `datosCarta()` en `carta.ts`. Registrado también como duda abierta en QUESTIONS.md (Q-009).

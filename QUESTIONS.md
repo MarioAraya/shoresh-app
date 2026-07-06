@@ -64,3 +64,9 @@ Preguntas para Mario. Claude Code: agrega aquí toda duda que encuentres durante
 - Decisión tomada (default): se implementó `lectura.ts` calculando la sefirá del nombre a partir de la reducción real de `analizarNombre()` (sin forzar el valor). El test que verifica "Tiferet" quedó `.todo`; se agregó un test real que confirma la sefirá actual (Guevurá) para dejar explícito el comportamiento vigente.
 - Alternativas: si se resuelve Q-007 corrigiendo la regla de vocal interna para que Araya dé 217, este fixture de lectura debería empezar a mostrar Tiferet automáticamente, sin tocar `lectura.ts`.
 - Respuesta de Mario: (pendiente)
+
+## Q-009: ¿La carta compartible destaca la sefirá/letra del nombre o del camino de vida?
+- Contexto: spec 05 pide destacar "la sefirá del usuario" y una "letra hebrea asociada" en `<CartaSVG>`, sin aclarar si viene del número de nombre o del camino de vida.
+- Decisión tomada (default): se usa el camino de vida (ver `docs/DECISIONS.md` ADR-003). El número de nombre igual se muestra en la carta, pero sin sefirá/letra destacada propia.
+- Alternativas: destacar la del nombre; destacar ambas con dos árboles/marcas; dejarlo configurable.
+- Respuesta de Mario: (pendiente)
