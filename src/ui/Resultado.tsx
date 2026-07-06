@@ -1,0 +1,73 @@
+/**
+ * Estado 2 (spec 05): muestra la lectura completa (spec 04), el panel
+ * "Cómo se calculó" y la carta compartible con botón de descarga.
+ */
+import { useRef, useState } from 'preact/hooks';
+import type { AnalisisCompleto, Lectura } from '../core/lectura';
+import type { DatosCarta } from '../core/carta';
+import { PanelCalculo } from './PanelCalculo';
+import { CartaSVG } from './CartaSVG';
+import { descargarCartaPNG } from './descargarCarta';
+
+export interface ResultadoProps {
+  analisis: AnalisisCompleto;
+  lectura: Lectura;
+  carta: DatosCarta;
+  onVolver: () => void;
+}
+
+export function Resultado({ analisis, lectura, carta, onVolver }: ResultadoProps) {
+  const contenedorRef = useRef<HTMLDivElement>(null);
+  const [descargando, setDescargando] = useState(false);
+  const [errorDescarga, setErrorDescarga] = useState<string | null>(null);
+
+  async function descargar() {
+    const svg = contenedorRef.current?.querySelector('svg');
+    if (!svg) return;
+    setDescargando(true);
+    setErrorDescarga(null);
+    try {
+      await descargarCartaPNG(svg, `shoresh-${carta.nombrePila.toLowerCase()}.png`);
+    } catch {
+      setErrorDescarga('No se pudo generar la imagen. Intenta de nuevo.');
+    } finally {
+      setDescargando(false);
+    }
+  }
+
+  return (
+    <div>
+      {lectura.map((seccion) => (
+        <section class="seccion" key={seccion.titulo}>
+          <h2>{seccion.titulo}</h2>
+          {seccion.parrafos.map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+        </section>
+      ))}
+
+      <PanelCalculo nombre={analisis.nombre} />
+
+      <div class="carta-contenedor" ref={contenedorRef}>
+        <CartaSVG datos={carta} />
+      </div>
+
+      <button type="button" class="boton-primario" onClick={descargar} disabled={descargando}>
+        {descargando ? 'Generando…' : 'Descargar imagen'}
+      </button>
+      {errorDescarga && (
+        <p class="error" role="alert">
+          {errorDescarga}
+        </p>
+      )}
+
+      <button type="button" class="boton-secundario" style="margin-top:0.75rem" onClick={onVolver}>
+        Calcular otro nombre
+      </button>
+
+      <p class="disclaimer">
+        Lectura simbólica inspirada en la tradición cabalística. No es doctrina religiosa ni predicción.
+      </p>
+    </div>
+  );
+}

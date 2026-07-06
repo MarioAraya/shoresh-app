@@ -27,3 +27,11 @@ ADRs cortos: contexto, decisión, consecuencia. Uno por decisión de arquitectur
 **Decisión:** se usa el camino de vida como "número principal" para elegir la sefirá y la letra destacadas en la carta (`src/core/carta.ts`), por ser el número central de la numerología clásica (equivalente al "life path number"). El número de nombre se muestra igualmente en la carta, pero sin sefirá/letra propia.
 
 **Consecuencia:** decisión reversible sin tocar la UI: si Mario prefiere que la carta destaque la sefirá del nombre en vez de la del camino, alcanza con cambiar `datosCarta()` en `carta.ts`. Registrado también como duda abierta en QUESTIONS.md (Q-009).
+
+## ADR-004: No pasar `ref` a través de componentes función de Preact para acceder al DOM
+
+**Contexto:** al implementar la descarga de la carta (`<CartaSVG>` → canvas → PNG), se intentó pasar un `ref` de Preact como prop a `<CartaSVG ref={svgRef} />` y reenviarlo manualmente al `<svg>` interno. En tiempo de ejecución, `svgRef.current` terminaba con un valor truthy que NO era un `Node` real (`XMLSerializer.serializeToString()` fallaba con `TypeError: parameter 1 is not of type 'Node'`), detectado recién en el test E2E de Playwright, no en unit tests ni typecheck.
+
+**Decisión:** en vez de reenviar `ref` a través del componente función, se envuelve el `<CartaSVG>` en un `<div ref={contenedorRef}>` en el componente padre (`Resultado.tsx`) y se obtiene el `<svg>` real con `contenedorRef.current.querySelector('svg')` al momento de descargar.
+
+**Consecuencia:** patrón a seguir en el resto de la UI: si un componente hijo necesita exponer su nodo DOM a un padre, envolver con un contenedor con ref propio en vez de intentar reenviar `ref` como prop, salvo que se verifique explícitamente con una prueba de runtime (no alcanza con `tsc`, que no detectó el problema).
