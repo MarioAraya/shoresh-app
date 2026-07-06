@@ -1,0 +1,201 @@
+{
+  "numeros": {
+    "1": {
+      "sefira": "Keter",
+      "titulo": "El Origen",
+      "esencia": "El uno es el punto de partida, la voluntad pura antes de la forma. Todo empieza contigo: cuando aparece en un nombre o un camino de vida, señala a alguien llamado a abrir camino, no a seguirlo.",
+      "luz": "Liderazgo natural, iniciativa, capacidad de empezar lo que otros no se atreven. El uno inspira porque actúa primero.",
+      "sombra": "Puede aislarse en su propia visión y confundir independencia con soledad, o terquedad con determinación.",
+      "consejo": "Practica delegar sin soltar el rumbo: liderar no es hacerlo todo solo, es abrir la puerta y sostenerla."
+    },
+    "2": {
+      "sefira": "Jojmá",
+      "titulo": "El Espejo",
+      "esencia": "El dos es la chispa que aparece en el encuentro, la sabiduría que no razona sino que intuye de golpe. Representa vínculo, comparación, la mitad que busca su otra mitad.",
+      "luz": "Sensibilidad, diplomacia, capacidad de ver lo que el otro necesita antes de que lo diga.",
+      "sombra": "Tiende a la dependencia emocional y a medirse siempre en relación a alguien más, perdiendo el propio centro.",
+      "consejo": "Cultiva vínculos sin necesitar validación constante: tu don es sentir al otro, no desaparecer en él."
+    },
+    "3": {
+      "sefira": "Biná",
+      "titulo": "La Estructura",
+      "esencia": "El tres transforma la intuición en forma: es la comprensión que ordena, planifica y da sentido a lo que antes era solo chispa. Numéricamente es también expresión y creatividad.",
+      "luz": "Capacidad analítica, comunicación clara, don para dar estructura a ideas dispersas.",
+      "sombra": "Puede volverse rígido en la necesidad de entenderlo todo antes de actuar, o dispersarse en detalles.",
+      "consejo": "Deja espacio para lo que aún no comprendes del todo: no toda estructura necesita estar terminada para sostener algo."
+    },
+    "4": {
+      "sefira": "Jesed",
+      "titulo": "La Casa",
+      "esencia": "El cuatro es cimiento: los cuatro puntos cardinales, las cuatro patas de la mesa, la bondad que se expande sin medida. Es estabilidad que se construye con generosidad.",
+      "luz": "Confiabilidad, generosidad genuina, capacidad de sostener a otros sin agotarse.",
+      "sombra": "Riesgo de dar de más hasta perder los propios límites, o de volverse rígido cuando la estructura se vuelve excusa para no cambiar.",
+      "consejo": "La bondad más sólida es la que también se da a uno mismo. Pon límites sin dejar de ser generoso."
+    },
+    "5": {
+      "sefira": "Guevurá",
+      "titulo": "El Filo",
+      "esencia": "El cinco es el rigor que da forma poniendo límites, la fuerza que corta lo que sobra para que lo esencial pueda crecer. Es también movimiento, cambio, la libertad de romper el molde.",
+      "luz": "Disciplina, coraje para decir que no, capacidad de discernir con claridad lo que sirve de lo que no.",
+      "sombra": "Puede endurecerse en juicio o severidad, tanto hacia otros como hacia sí mismo, y confundir libertad con impulsividad.",
+      "consejo": "Usa tu filo para podar, no para herir. El rigor más sabio deja espacio para volver a crecer."
+    },
+    "6": {
+      "sefira": "Tiferet",
+      "titulo": "El Corazón",
+      "esencia": "El seis es el punto de equilibrio entre la expansión y el límite, la belleza que nace de sostener los opuestos sin romperse. Es el corazón del árbol, el centro que armoniza.",
+      "luz": "Sentido estético, empatía, capacidad de mediar y de ver belleza incluso en el conflicto.",
+      "sombra": "Puede caer en la necesidad de agradar a todos o en la parálisis de querer un equilibrio perfecto e inexistente.",
+      "consejo": "La armonía no es ausencia de tensión, es la habilidad de sostenerla con gracia. No busques la calma perfecta, busca el centro."
+    },
+    "7": {
+      "sefira": "Netzaj",
+      "titulo": "El Impulso",
+      "esencia": "El siete es la fuerza que persiste, la victoria que no llega de una vez sino que se construye con constancia. Es también introspección, el número que se retira para comprender antes de volver a avanzar.",
+      "luz": "Perseverancia, profundidad, capacidad de sostener un propósito a largo plazo sin necesitar aplausos inmediatos.",
+      "sombra": "Puede aislarse en el análisis o la espera, postergando la acción hasta que el momento «perfecto» nunca llega.",
+      "consejo": "Confía en tu constancia, pero ponle fecha: la perseverancia sin movimiento se vuelve estancamiento."
+    },
+    "8": {
+      "sefira": "Hod",
+      "titulo": "El Reflejo",
+      "esencia": "El ocho es esplendor que se expresa hacia afuera: comunicación, detalle, la capacidad de traducir en palabras o formas lo que antes era solo sensación. También carga con el símbolo del infinito y la ambición material.",
+      "luz": "Elocuencia, sentido práctico, capacidad de organizar y comunicar con precisión.",
+      "sombra": "Puede perderse en la imagen que proyecta o medir su valor únicamente en logros y reconocimiento externo.",
+      "consejo": "Que tu brillo no dependa de que alguien lo aplauda. El esplendor más duradero es el que también se sostiene en privado."
+    },
+    "9": {
+      "sefira": "Yesod",
+      "titulo": "El Puente",
+      "esencia": "El nueve es fundamento y cierre de ciclo: la última cifra simple antes de volver a empezar, el puente entre lo que fuiste construyendo y lo que viene. Es también compasión y visión amplia.",
+      "luz": "Sabiduría integradora, generosidad universal, capacidad de cerrar etapas con sentido en vez de dejarlas sueltas.",
+      "sombra": "Puede quedar atrapado en despedidas o en cargar responsabilidades ajenas como si el mundo entero le tocara sostenerlo.",
+      "consejo": "Cerrar un ciclo no es cargar con todo lo vivido, es soltar con gratitud lo que ya cumplió su función."
+    }
+  },
+  "maestros": {
+    "11": {
+      "titulo": "El Mensajero",
+      "esencia": "El once no se reduce: es intuición elevada al cuadrado, un mensaje que llega antes de que la razón lo explique. Quien lo porta suele sentir las cosas con una intensidad que no siempre sabe nombrar.",
+      "luz": "Inspiración, sensibilidad extrasensorial, capacidad de anticipar e inspirar a otros con una sola idea o gesto.",
+      "sombra": "La intensidad puede desbordar en ansiedad o en la sensación de no encajar en ningún lado, de estar siempre «entre» dos mundos.",
+      "consejo": "Ancla la visión en algo concreto cada día. La intuición se vuelve fuerza cuando tiene un lugar donde aterrizar."
+    },
+    "22": {
+      "titulo": "El Constructor",
+      "esencia": "El veintidós toma la visión del once y la vuelve estructura tangible: es el número de quien sueña en grande y además sabe levantar los cimientos para que ese sueño exista en el mundo.",
+      "luz": "Visión práctica a gran escala, disciplina puesta al servicio de un propósito colectivo, capacidad de materializar lo que otros solo imaginan.",
+      "sombra": "El peso de la propia ambición puede volverse abrumador, generando la sensación de nunca estar a la altura de lo que uno mismo se exige.",
+      "consejo": "No hace falta construir la obra completa en un día. Cada cimiento cuenta, incluso el que nadie ve todavía."
+    },
+    "33": {
+      "titulo": "El Sanador",
+      "esencia": "El treinta y tres es servicio y compasión llevados a su forma más elevada: no construye para sí, construye para sostener a otros. Es el número maestro asociado a la entrega desinteresada.",
+      "luz": "Compasión profunda, capacidad de acompañar y sostener a otros, generosidad que no espera nada a cambio.",
+      "sombra": "El riesgo es diluirse por completo en las necesidades ajenas, olvidando que también merece cuidado y descanso.",
+      "consejo": "Cuidar a otros empieza por cuidarte a ti. Tu compasión es más sostenible cuando incluye tu propio nombre en la lista."
+    }
+  },
+  "especiales": {
+    "13": {
+      "palabras": ["Echad (unidad)", "Ahavá (amor)"],
+      "texto": "Trece es la guematria de Echad, «uno», y también de Ahavá, «amor»: la tradición ve en esto una ecuación deliberada, unidad y amor comparten número porque son, en el fondo, la misma fuerza. Si el 13 aparece en tu análisis, hay ahí un llamado a la integración más que a la fragmentación."
+    },
+    "15": {
+      "palabras": ["Yah (nombre divino abreviado)"],
+      "texto": "Quince es la guematria de Yah, una de las formas abreviadas del nombre divino, la misma sílaba que cierra palabras como «Halleluyah». Aparece como un guiño a la presencia que sostiene incluso en lo pequeño y lo breve."
+    },
+    "18": {
+      "palabras": ["Jai (vida)"],
+      "texto": "Dieciocho es Jai, «vida», y por eso en la tradición judía los regalos y donaciones suelen darse en múltiplos de dieciocho: es un número que bendice literalmente con más vida. Si aparece en tu camino, léelo como una afirmación de vitalidad."
+    },
+    "21": {
+      "palabras": ["Ehyé (Yo Seré)"],
+      "texto": "Veintiuno es la guematria de Ehyé, «Yo Seré», la respuesta que recibe Moshé frente a la zarza ardiente cuando pregunta el nombre de lo divino. Es un número que apunta al devenir, a una identidad que se construye en el tiempo y no de una sola vez."
+    },
+    "26": {
+      "palabras": ["el Nombre de 4 letras (YHVH)"],
+      "texto": "Veintiséis es la guematria del Tetragrámaton, el nombre de cuatro letras que la tradición considera inefable. Es el número más cargado de reverencia: cuando aparece, suele leerse como una señal de propósito mayor, no de casualidad."
+    },
+    "32": {
+      "palabras": ["Lev (corazón)"],
+      "texto": "Treinta y dos es Lev, «corazón», y también el número de los legendarios «senderos de sabiduría» del Sefer Yetzirá, el texto místico más antiguo de la Cabalá. Conecta sentir y saber como un mismo camino."
+    },
+    "72": {
+      "palabras": ["Jesed (bondad, también sefirá)"],
+      "texto": "Setenta y dos es la guematria de Jesed, bondad, y también el número asociado a los tradicionales 72 nombres derivados del relato del Éxodo. Es un número de abundancia que se multiplica cuando se comparte."
+    }
+  },
+  "letras": {
+    "alef": { "simbolo": "א", "valor": 1, "significado": "El buey, la fuerza silenciosa y el principio sin sonido propio; la letra que sostiene sin imponerse.", "pictograma": "cabeza de buey" },
+    "bet": { "simbolo": "ב", "valor": 2, "significado": "La casa, el primer recipiente, el adentro que empieza a tomar forma.", "pictograma": "planta de una casa" },
+    "guimel": { "simbolo": "ג", "valor": 3, "significado": "El camello, quien atraviesa la distancia y sostiene el paso incluso en la escasez.", "pictograma": "camello / pie que camina" },
+    "dalet": { "simbolo": "ד", "valor": 4, "significado": "La puerta, el umbral entre un espacio y otro, la posibilidad de entrar o salir.", "pictograma": "puerta" },
+    "hei": { "simbolo": "ה", "valor": 5, "significado": "La ventana, el aliento que se deja ver, la revelación breve de lo que hay adentro.", "pictograma": "ventana / persona con brazos alzados" },
+    "vav": { "simbolo": "ו", "valor": 6, "significado": "El clavo o gancho, lo que conecta una cosa con otra sin fundirlas.", "pictograma": "clavo o gancho" },
+    "zain": { "simbolo": "ז", "valor": 7, "significado": "La espada o herramienta pequeña, el corte necesario para defender lo propio.", "pictograma": "arma cortante" },
+    "jet": { "simbolo": "ח", "valor": 8, "significado": "La cerca o el vallado, el límite que protege un espacio de vida sin encerrarlo del todo.", "pictograma": "cerca o vallado" },
+    "tet": { "simbolo": "ט", "valor": 9, "significado": "La serpiente enroscada, el bien escondido dentro de lo que a primera vista parece amenaza.", "pictograma": "serpiente enroscada" },
+    "yud": { "simbolo": "י", "valor": 10, "significado": "La mano cerrada o la semilla, el punto mínimo que contiene todo el potencial antes de desplegarse.", "pictograma": "mano cerrada / semilla" },
+    "kaf": { "simbolo": "כ", "valor": 20, "significado": "La palma abierta, la capacidad de recibir y de dar forma con las manos.", "pictograma": "palma de la mano" },
+    "lamed": { "simbolo": "ל", "valor": 30, "significado": "El aguijón del pastor, lo que impulsa a aprender y a enseñar, a subir más alto.", "pictograma": "vara de pastor" },
+    "mem": { "simbolo": "מ", "valor": 40, "significado": "El agua, lo fluido y lo oculto, la fuente de la que todo lo demás se nutre.", "pictograma": "agua / olas" },
+    "nun": { "simbolo": "נ", "valor": 50, "significado": "El pez o la semilla que germina bajo la superficie, la continuidad de la vida que aún no se ve.", "pictograma": "pez / semilla germinando" },
+    "samej": { "simbolo": "ס", "valor": 60, "significado": "El sostén o pilar circular, lo que rodea y protege sin dejar huecos.", "pictograma": "pilar o soporte circular" },
+    "ain": { "simbolo": "ע", "valor": 70, "significado": "El ojo, la mirada que percibe más allá de lo evidente, la fuente que ve.", "pictograma": "ojo" },
+    "pei": { "simbolo": "פ", "valor": 80, "significado": "La boca, la palabra que sale y se vuelve acción en el mundo.", "pictograma": "boca" },
+    "tzadi": { "simbolo": "צ", "valor": 90, "significado": "El anzuelo o «el justo», quien persevera con integridad incluso cuando nadie lo ve.", "pictograma": "anzuelo / persona inclinada" },
+    "kuf": { "simbolo": "ק", "valor": 100, "significado": "La nuca o el horizonte, lo que está fuera del campo de visión inmediato, lo instintivo y lo sagrado a la vez.", "pictograma": "horizonte / nuca" },
+    "resh": { "simbolo": "ר", "valor": 200, "significado": "La cabeza, el liderazgo, el comienzo que piensa antes de actuar.", "pictograma": "cabeza de perfil" },
+    "shin": { "simbolo": "ש", "valor": 300, "significado": "El diente o el fuego, lo que transforma masticando o quemando, cambio profundo.", "pictograma": "diente / llama" },
+    "tav": { "simbolo": "ת", "valor": 400, "significado": "La marca o la firma, el sello que cierra un ciclo y certifica que algo se cumplió.", "pictograma": "cruz o marca de firma" }
+  },
+  "sefirot": {
+    "keter": { "cualidad": "Corona / voluntad pura", "texto": "Keter es el punto anterior a todo pensamiento, la voluntad que enciende el resto del árbol antes de que exista forma. No se explica, se intuye: es el impulso original detrás de cualquier comienzo." },
+    "jojma": { "cualidad": "Sabiduría / chispa", "texto": "Jojmá es el relámpago de sabiduría que llega entero, sin pasos intermedios: la intuición pura antes de que la razón la explique. Es expansiva, el primer «sí» del universo." },
+    "bina": { "cualidad": "Entendimiento / estructura", "texto": "Biná recibe la chispa de Jojmá y la convierte en estructura, en comprensión que se puede sostener y transmitir. Es la matriz conceptual donde una idea se vuelve forma." },
+    "jesed": { "cualidad": "Bondad / expansión", "texto": "Jesed es la bondad que no mide, el amor que se expande sin freno. Sin límite, sin embargo, puede desbordar; por eso el árbol lo equilibra con Guevurá." },
+    "gevura": { "cualidad": "Rigor / fuerza", "texto": "Guevurá es la disciplina que da forma poniendo límites, el juicio que discierne y, cuando hace falta, dice que no. Es el filo necesario para que la bondad de Jesed no se disuelva en exceso." },
+    "tiferet": { "cualidad": "Belleza / equilibrio", "texto": "Tiferet es el corazón del árbol, el punto donde Jesed y Guevurá se equilibran en armonía y belleza. Representa la compasión que integra los extremos sin anularlos." },
+    "netzaj": { "cualidad": "Eternidad / perseverancia", "texto": "Netzaj es la resistencia que sostiene un propósito a través del tiempo, la victoria que no es un instante sino una constancia. Se asocia también con la emoción y el impulso creativo." },
+    "hod": { "cualidad": "Esplendor / comunicación", "texto": "Hod es la forma en que lo interior se expresa hacia afuera: el lenguaje, el detalle, la humildad de reconocer los propios límites. Equilibra el impulso de Netzaj con precisión." },
+    "yesod": { "cualidad": "Fundamento / conexión", "texto": "Yesod es el canal que conecta todas las sefirot anteriores con Maljut, el mundo concreto. Es fundamento, pero también el puente que hace que lo espiritual se vuelva experiencia vivida." },
+    "maljut": { "cualidad": "Reino / manifestación", "texto": "Maljut es el reino, el mundo tal como se manifiesta y se vive día a día. Es la única sefirá que no genera luz propia: refleja y recibe la de todas las demás, y por eso representa también la humildad de recibir." }
+  },
+  "diasSemana": {
+    "1": { "nombre": "domingo", "texto": "Primer día, luz separada de la oscuridad, asociado a Jesed: la bondad expansiva de empezar de cero." },
+    "2": { "nombre": "lunes", "texto": "Segundo día, separación de las aguas superiores e inferiores, asociado a Guevurá: el límite necesario para que exista un adentro y un afuera." },
+    "3": { "nombre": "martes", "texto": "Tercer día, aparece la vegetación y la tierra seca, asociado a Tiferet: el equilibrio que permite que la vida crezca con orden y belleza." },
+    "4": { "nombre": "miércoles", "texto": "Cuarto día, se crean el sol, la luna y las estrellas, asociado a Netzaj: la constancia de los ciclos que se repiten sin agotarse." },
+    "5": { "nombre": "jueves", "texto": "Quinto día, aparecen los peces y las aves, la vida que se multiplica y se expresa en el mundo, asociado a Hod." },
+    "6": { "nombre": "viernes", "texto": "Sexto día, creación del ser humano, preparación del Shabat, asociado a Yesod: el fundamento donde todo lo anterior se sostiene y se conecta." },
+    "7": { "nombre": "sábado", "texto": "Séptimo día, el Shabat, descanso y manifestación plena, asociado a Maljut: el reino que recibe y disfruta lo construido durante la semana." }
+  },
+  "mesesHebreos": {
+    "nisan": { "texto": "Nisan abre el año hebreo con la salida de Egipto y Pésaj: es el mes de la libertad recién estrenada, del primer paso fuera de lo conocido.", "signo": "Taleh (cordero)" },
+    "iyyar": { "texto": "Iyyar es un mes de tránsito y sanación, entre la libertad de Pésaj y la entrega de la Torá en Shavuot; tradicionalmente asociado a la recuperación y a la cuenta del Ómer.", "signo": "Shor (toro)" },
+    "sivan": { "texto": "Sivan es el mes de Shavuot, la entrega de la Torá: representa el compromiso, la recepción consciente de algo que transforma.", "signo": "Teomim (mellizos)" },
+    "tamuz": { "texto": "Tamuz marca el inicio de un período de duelo colectivo en el calendario judío, un mes que invita a la introspección más que a la celebración.", "signo": "Sartán (cangrejo)" },
+    "av": { "texto": "Av contiene a Tishá BeAv, el día de mayor luto del calendario judío, pero también anticipa la reconstrucción: enseña que del quiebre puede nacer consuelo.", "signo": "Arié (león)" },
+    "elul": { "texto": "Elul es el mes de la introspección previa al Año Nuevo, tiempo de revisar el año que termina y prepararse con honestidad para el que empieza.", "signo": "Betulá (virgen)" },
+    "tishrei": { "texto": "Tishrei concentra las festividades más solemnes del año: Rosh Hashaná, Yom Kipur y Sucot. Es el mes del balance, el perdón y la alegría que sigue después.", "signo": "Moznaim (balanza)" },
+    "cheshvan": { "texto": "Cheshvan es el único mes sin festividades propias, un tiempo silencioso después de la intensidad de Tishrei: invita a sostener lo aprendido sin necesitar un evento que lo celebre.", "signo": "Akrav (escorpión)" },
+    "kislev": { "texto": "Kislev es el mes de los sueños y de Janucá, la fiesta de la luz que persiste incluso cuando el aceite parece no alcanzar.", "signo": "Keshet (arquero)" },
+    "tevet": { "texto": "Tevet profundiza el invierno y continúa Janucá en sus primeros días: es un mes de resguardo, de luz pequeña sostenida en medio del frío.", "signo": "Gdi (cabra)" },
+    "shvat": { "texto": "Shevat trae Tu BiShvat, el año nuevo de los árboles: celebra el crecimiento silencioso que ocurre bajo tierra antes de que se note en la superficie.", "signo": "Dli (aguador)" },
+    "adar": { "texto": "Adar es el mes de Purim, la fiesta que invierte el orden esperado de las cosas: la tradición dice que «cuando entra Adar, se multiplica la alegría».", "signo": "Daguim (peces)" },
+    "adari": { "texto": "Adar I aparece solo en años bisiestos del calendario hebreo, un mes «extra» que ajusta el ciclo lunar al solar, sin festividades propias.", "signo": "Daguim (peces)" },
+    "adarii": { "texto": "Adar II es, en años bisiestos, el mes que conserva Purim y todas sus costumbres: el «verdadero» Adar de ese año.", "signo": "Daguim (peces)" }
+  },
+  "festividades": {
+    "januca": { "texto": "Janucá es la fiesta de la luz que persiste: ocho días que conmemoran el milagro de un aceite que debía durar uno solo. Habla de resistencia y de una luz que no depende de tener «suficiente» para empezar a brillar." },
+    "pesaj": { "texto": "Pésaj conmemora la salida de Egipto, el paso de la esclavitud a la libertad. Es la fiesta que recuerda que ningún lugar fijo, por conocido que sea, vale más que la propia libertad." },
+    "sucot": { "texto": "Sucot recuerda el paso por el desierto viviendo en cabañas temporales: celebra la confianza de habitar lo transitorio sin que eso reste alegría. Es, por tradición, «el tiempo de nuestra alegría»." },
+    "roshhashana": { "texto": "Rosh Hashaná es el año nuevo hebreo, el día del juicio y también del renacimiento: invita a empezar de nuevo con la conciencia de lo vivido, no a pesar de ella." },
+    "yomkipur": { "texto": "Yom Kipur es el día del perdón, el más solemne del calendario: un alto completo para revisar, reparar y soltar lo que ya no corresponde cargar." },
+    "shavuot": { "texto": "Shavuot celebra la entrega de la Torá en el Sinaí: representa el momento en que la libertad recién ganada se vuelve compromiso y sentido compartido." },
+    "purim": { "texto": "Purim celebra un giro inesperado de la historia, donde lo que parecía una amenaza se transforma en salvación. Se vive con disfraces y alegría, recordando que las apariencias no siempre dicen la verdad completa." },
+    "tubishvat": { "texto": "Tu BiShvat es el año nuevo de los árboles: honra el crecimiento que ocurre en silencio, bajo tierra, mucho antes de que se vea algún fruto." },
+    "lagbaomer": { "texto": "Lag BaÓmer interrumpe con alegría un período de duelo tradicional, marcando una pausa luminosa en medio del recogimiento del conteo del Ómer." }
+  }
+}

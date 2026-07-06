@@ -58,3 +58,9 @@ Preguntas para Mario. Claude Code: agrega aquí toda duda que encuentres durante
 - Decisión tomada (default): NO se ajustaron las reglas de consonantes para forzar estos 5 valores (la spec solo autoriza ajustar reglas de vocales para los 5 fixtures obligatorios, no reglas de consonantes para los de referencia). Los 5 tests quedan `.todo` con el valor calculado anotado; los 2 que coinciden (Hernán, Cofré) se promovieron a test real.
 - Alternativas: revisar si la tabla de referencia usa una convención de guematria distinta (ej. mispar katan, milui, o variantes sonoras/sordas de c/s/n) y ajustar `docs/DECISIONS.md` + spec 01 si Mario confirma cuál.
 - Respuesta de Mario: (pendiente)
+
+## Q-008: Sefirá del nombre del fixture de spec 04 no da Tiferet
+- Contexto: spec 04 dice que el snapshot de "Mario Hernán Araya Romero, 02-12-1983, 03:33" debe incluir "Tiferet" como sefirá del nombre. Con la implementación actual (Araya=216, ver Q-007) el total de guematria del nombre completo es 1229, que reduce a 5 (Guevurá), no a 6 (Tiferet). Si Araya fuera 217 (valor de referencia de spec 01), el total sería 1230 → reduce a 6 → Tiferet, cerrando exacto con lo que anticipa la spec 04.
+- Decisión tomada (default): se implementó `lectura.ts` calculando la sefirá del nombre a partir de la reducción real de `analizarNombre()` (sin forzar el valor). El test que verifica "Tiferet" quedó `.todo`; se agregó un test real que confirma la sefirá actual (Guevurá) para dejar explícito el comportamiento vigente.
+- Alternativas: si se resuelve Q-007 corrigiendo la regla de vocal interna para que Araya dé 217, este fixture de lectura debería empezar a mostrar Tiferet automáticamente, sin tocar `lectura.ts`.
+- Respuesta de Mario: (pendiente)
