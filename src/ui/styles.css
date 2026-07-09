@@ -174,3 +174,34 @@ table.tabla-calculo td {
   text-align: center;
   margin-top: 1.5rem;
 }
+
+@media print {
+  @page {
+    margin: 1.2cm;
+  }
+
+  .no-imprimir {
+    display: none;
+  }
+
+  html,
+  body {
+    background: var(--color-fondo);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #app {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .seccion,
+  details.panel-calculo {
+    break-inside: avoid;
+  }
+
+  .carta-contenedor svg {
+    max-width: 100%;
+  }
+}

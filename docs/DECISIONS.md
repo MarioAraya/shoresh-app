@@ -35,3 +35,11 @@ ADRs cortos: contexto, decisión, consecuencia. Uno por decisión de arquitectur
 **Decisión:** en vez de reenviar `ref` a través del componente función, se envuelve el `<CartaSVG>` en un `<div ref={contenedorRef}>` en el componente padre (`Resultado.tsx`) y se obtiene el `<svg>` real con `contenedorRef.current.querySelector('svg')` al momento de descargar.
 
 **Consecuencia:** patrón a seguir en el resto de la UI: si un componente hijo necesita exponer su nodo DOM a un padre, envolver con un contenedor con ref propio en vez de intentar reenviar `ref` como prop, salvo que se verifique explícitamente con una prueba de runtime (no alcanza con `tsc`, que no detectó el problema).
+
+## ADR-005: Descarga de "todo en PDF" vía `window.print()`, sin librería de PDF
+
+**Contexto:** se pidió poder descargar la lectura completa (texto + carta) en un PDF. Las opciones eran (a) agregar una librería como `jsPDF` + `html2canvas` para generar el PDF directamente con un clic, o (b) usar el diálogo de impresión nativo del navegador (`window.print()`) con CSS `@media print`, dejando que el usuario elija "Guardar como PDF".
+
+**Decisión:** se usa `window.print()` sin agregar dependencias. Se añadió una clase `.no-imprimir` para ocultar botones/controles al imprimir, `@page { margin: 1.2cm }`, `break-inside: avoid` en las secciones y la carta, y `print-color-adjust: exact` para que el fondo oscuro se imprima (el usuario puede desactivar "gráficos de fondo" en su diálogo de impresión si prefiere ahorrar tinta).
+
+**Consecuencia:** cero dependencias nuevas (coherente con CLAUDE.md: "no agregar dependencias fuera de las listadas sin justificarlo"), pero la UX requiere un paso extra del usuario (elegir "Guardar como PDF" en el diálogo del navegador) en vez de una descarga directa de un solo clic. Si en V1.1 se prioriza la UX de un clic, revisar esta decisión y evaluar `jsPDF`/`html2canvas`, registrando la nueva dependencia en QUESTIONS.md.

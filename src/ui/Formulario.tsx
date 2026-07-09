@@ -103,6 +103,11 @@ export function Formulario({ onCalcular }: FormularioProps) {
       <button type="submit" class="boton-primario">
         Calcular
       </button>
+
+      <p class="disclaimer">
+        No se almacena ningún dato ingresado: no se guarda, no se usa ni se distribuye. Solo se usa en tu
+        navegador para el cálculo, y desaparece al cerrar o recargar la página.
+      </p>
     </form>
   );
 }

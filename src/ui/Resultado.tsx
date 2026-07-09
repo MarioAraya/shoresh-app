@@ -18,6 +18,7 @@ export interface ResultadoProps {
 
 export function Resultado({ analisis, lectura, carta, onVolver }: ResultadoProps) {
   const contenedorRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
   const [descargando, setDescargando] = useState(false);
   const [errorDescarga, setErrorDescarga] = useState<string | null>(null);
 
@@ -35,6 +36,11 @@ export function Resultado({ analisis, lectura, carta, onVolver }: ResultadoProps
     }
   }
 
+  function descargarPDF() {
+    panelRef.current?.querySelector('details')?.setAttribute('open', '');
+    window.print();
+  }
+
   return (
     <div>
       {lectura.map((seccion) => (
@@ -46,24 +52,35 @@ export function Resultado({ analisis, lectura, carta, onVolver }: ResultadoProps
         </section>
       ))}
 
-      <PanelCalculo nombre={analisis.nombre} />
+      <div ref={panelRef}>
+        <PanelCalculo nombre={analisis.nombre} />
+      </div>
 
       <div class="carta-contenedor" ref={contenedorRef}>
         <CartaSVG datos={carta} />
       </div>
 
-      <button type="button" class="boton-primario" onClick={descargar} disabled={descargando}>
-        {descargando ? 'Generando…' : 'Descargar imagen'}
-      </button>
-      {errorDescarga && (
-        <p class="error" role="alert">
-          {errorDescarga}
-        </p>
-      )}
+      <div class="no-imprimir">
+        <button type="button" class="boton-primario" onClick={descargar} disabled={descargando}>
+          {descargando ? 'Generando…' : 'Descargar imagen'}
+        </button>
+        {errorDescarga && (
+          <p class="error" role="alert">
+            {errorDescarga}
+          </p>
+        )}
 
-      <button type="button" class="boton-secundario" style="margin-top:0.75rem" onClick={onVolver}>
-        Calcular otro nombre
-      </button>
+        <button type="button" class="boton-secundario" style="margin-top:0.75rem" onClick={descargarPDF}>
+          Descargar todo (PDF)
+        </button>
+        <span class="hint" style="display:block;text-align:center;margin-top:0.4rem">
+          Se abre el diálogo de impresión: elige «Guardar como PDF».
+        </span>
+
+        <button type="button" class="boton-secundario" style="margin-top:0.75rem" onClick={onVolver}>
+          Calcular otro nombre
+        </button>
+      </div>
 
       <p class="disclaimer">
         Lectura simbólica inspirada en la tradición cabalística. No es doctrina religiosa ni predicción.

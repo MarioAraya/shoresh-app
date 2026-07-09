@@ -22,4 +22,9 @@ test('formulario → resultado → descarga de carta', async ({ page }) => {
   await page.getByRole('button', { name: 'Descargar imagen' }).click();
   const descarga = await descargaPromesa;
   expect(descarga.suggestedFilename()).toMatch(/\.png$/);
+
+  // window.print() no abre un diálogo real en Chromium headless; solo se
+  // verifica que el botón exista y no rompa la página al hacer clic.
+  await page.getByRole('button', { name: 'Descargar todo (PDF)' }).click();
+  await expect(page.locator('body')).toContainText('256');
 });
