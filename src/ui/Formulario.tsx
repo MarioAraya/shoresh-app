@@ -80,6 +80,7 @@ export function Formulario({ onCalcular }: FormularioProps) {
           value={fechaTexto}
           onInput={(e) => setFechaTexto((e.target as HTMLInputElement).value)}
         />
+        <span class="hint">Formato día / mes / año (usa el selector del calendario si prefieres).</span>
       </div>
 
       <div class="campo">
