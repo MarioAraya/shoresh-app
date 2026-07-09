@@ -6,16 +6,16 @@
 import type { DatosCarta } from '../core/carta';
 
 const NODOS: Record<string, { x: number; y: number; nombre: string }> = {
-  keter: { x: 540, y: 280, nombre: 'Keter' },
-  jojma: { x: 740, y: 400, nombre: 'Jojmá' },
-  bina: { x: 340, y: 400, nombre: 'Biná' },
-  jesed: { x: 740, y: 560, nombre: 'Jesed' },
-  gevura: { x: 340, y: 560, nombre: 'Guevurá' },
-  tiferet: { x: 540, y: 640, nombre: 'Tiferet' },
-  netzaj: { x: 740, y: 780, nombre: 'Netzaj' },
-  hod: { x: 340, y: 780, nombre: 'Hod' },
-  yesod: { x: 540, y: 900, nombre: 'Yesod' },
-  maljut: { x: 540, y: 1040, nombre: 'Maljut' },
+  keter: { x: 540, y: 250, nombre: 'Keter' },
+  jojma: { x: 740, y: 365, nombre: 'Jojmá' },
+  bina: { x: 340, y: 365, nombre: 'Biná' },
+  jesed: { x: 740, y: 515, nombre: 'Jesed' },
+  gevura: { x: 340, y: 515, nombre: 'Guevurá' },
+  tiferet: { x: 540, y: 595, nombre: 'Tiferet' },
+  netzaj: { x: 740, y: 725, nombre: 'Netzaj' },
+  hod: { x: 340, y: 725, nombre: 'Hod' },
+  yesod: { x: 540, y: 840, nombre: 'Yesod' },
+  maljut: { x: 540, y: 955, nombre: 'Maljut' },
 };
 
 const CONEXIONES: [string, string][] = [
@@ -76,10 +76,10 @@ export function CartaSVG({ datos, url = 'shoresh.app' }: CartaSVGProps) {
     >
       <rect x="0" y="0" width="1080" height="1350" fill="#0b1224" />
 
-      <text x="540" y="120" textAnchor="middle" fill="#f5f0e6" fontSize="52" fontFamily="system-ui, sans-serif" fontWeight="600">
+      <text x="540" y="110" textAnchor="middle" fill="#f5f0e6" fontSize="58" fontFamily="system-ui, sans-serif" fontWeight="600">
         {datos.nombrePila}
       </text>
-      <text x="540" y="175" textAnchor="middle" fill="#b9c0d6" fontSize="28" fontFamily="system-ui, sans-serif">
+      <text x="540" y="160" textAnchor="middle" fill="#b9c0d6" fontSize="27" fontFamily="system-ui, sans-serif">
         Número de nombre: {datos.numeroNombre} · Camino de vida: {datos.caminoDeVida}
       </text>
 
@@ -102,19 +102,19 @@ export function CartaSVG({ datos, url = 'shoresh.app' }: CartaSVGProps) {
             <circle
               cx={nodo.x}
               cy={nodo.y}
-              r={destacado ? 46 : 30}
+              r={destacado ? 48 : 32}
               fill={destacado ? '#d4af37' : '#121b34'}
-              stroke={destacado ? '#f5f0e6' : '#263258'}
+              stroke={destacado ? '#f5f0e6' : '#3a4770'}
               strokeWidth={destacado ? 4 : 2}
             />
             <text
               x={nodo.x}
-              y={nodo.y + 65}
+              y={nodo.y + 68}
               textAnchor="middle"
-              fill={destacado ? '#d4af37' : '#b9c0d6'}
-              fontSize="22"
+              fill={destacado ? '#d4af37' : '#c7cee2'}
+              fontSize="25"
               fontFamily="system-ui, sans-serif"
-              fontWeight={destacado ? '700' : '400'}
+              fontWeight={destacado ? '700' : '500'}
             >
               {nodo.nombre}
             </text>
@@ -122,23 +122,26 @@ export function CartaSVG({ datos, url = 'shoresh.app' }: CartaSVGProps) {
         );
       })}
 
-      <text x="540" y="1150" textAnchor="middle" fill="#d4af37" fontSize="90" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1050" textAnchor="middle" fill="#d4af37" fontSize="100" fontFamily="system-ui, sans-serif">
         {datos.letraSimbolo}
       </text>
 
-      <text x="540" y="1195" textAnchor="middle" fill="#f5f0e6" fontSize="26" fontFamily="system-ui, sans-serif">
-        {envolverTexto(datos.frase, 42).map((linea, i) => (
-          <tspan key={i} x="540" dy={i === 0 ? 0 : 34}>
+      <text x="540" y="1120" textAnchor="middle" fill="#f5f0e6" fontSize="30" fontFamily="system-ui, sans-serif">
+        {envolverTexto(datos.frase, 32).map((linea, i) => (
+          <tspan key={i} x="540" dy={i === 0 ? 0 : 40}>
             {linea}
           </tspan>
         ))}
       </text>
 
-      <text x="540" y="1300" textAnchor="middle" fill="#b9c0d6" fontSize="20" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1275" textAnchor="middle" fill="#b9c0d6" fontSize="22" fontFamily="system-ui, sans-serif">
         {url}
       </text>
-      <text x="540" y="1328" textAnchor="middle" fill="#6d7592" fontSize="16" fontFamily="system-ui, sans-serif">
-        Lectura simbólica inspirada en la tradición cabalística. No es doctrina religiosa ni predicción.
+      <text x="540" y="1308" textAnchor="middle" fill="#7d86a3" fontSize="17" fontFamily="system-ui, sans-serif">
+        Lectura simbólica inspirada en la tradición cabalística.
+      </text>
+      <text x="540" y="1332" textAnchor="middle" fill="#7d86a3" fontSize="17" fontFamily="system-ui, sans-serif">
+        No es doctrina religiosa ni predicción.
       </text>
     </svg>
   );

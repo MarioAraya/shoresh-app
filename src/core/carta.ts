@@ -24,9 +24,14 @@ const NUMEROS = significados.numeros as unknown as Record<string, { esencia: str
 const SEFIROT = significados.sefirot as unknown as Record<string, { cualidad: string }>;
 const LETRAS = significados.letras as unknown as Record<string, { simbolo: string }>;
 
+const LARGO_MAXIMO_FRASE = 90;
+
 function primeraFrase(texto: string): string {
-  const [frase] = texto.split(/(?<=[.!?])\s/);
-  return frase;
+  const [primera] = texto.split(/(?<=[.!?])\s/);
+  if (primera.length <= LARGO_MAXIMO_FRASE) return primera;
+
+  const corte = primera.lastIndexOf(' ', LARGO_MAXIMO_FRASE);
+  return `${primera.slice(0, corte > 0 ? corte : LARGO_MAXIMO_FRASE)}…`;
 }
 
 export function datosCarta(analisis: AnalisisCompleto): DatosCarta {

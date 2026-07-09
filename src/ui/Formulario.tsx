@@ -87,6 +87,7 @@ export function Formulario({ onCalcular }: FormularioProps) {
         <input
           id="hora"
           type="time"
+          step="60"
           value={horaTexto}
           onInput={(e) => setHoraTexto((e.target as HTMLInputElement).value)}
         />

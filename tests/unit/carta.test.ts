@@ -25,4 +25,11 @@ describe('datosCarta (spec 05)', () => {
     expect(d.letraSimbolo).toBe('ח');
     expect(d.frase.length).toBeGreaterThan(0);
   });
+
+  it('trunca la frase a un largo legible en la carta (evita desbordar el pie)', () => {
+    const d = datosCarta(analisisFixture());
+    // La entrada de "8" (Hod) en significados.json tiene una primera oración
+    // larga (más de 100 caracteres); la carta debe truncarla, no mostrarla entera.
+    expect(d.frase.length).toBeLessThanOrEqual(91);
+  });
 });
