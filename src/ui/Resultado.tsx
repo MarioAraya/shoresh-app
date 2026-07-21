@@ -6,7 +6,7 @@ import { useRef, useState } from 'preact/hooks';
 import type { AnalisisCompleto, Lectura } from '../core/lectura';
 import type { DatosCarta } from '../core/carta';
 import { PanelCalculo } from './PanelCalculo';
-import { CartaSVG } from './CartaSVG';
+import { CartaSVG, NOMBRES_SEFIROT } from './CartaSVG';
 import { descargarCartaPNG } from './descargarCarta';
 
 export interface ResultadoProps {
@@ -43,6 +43,25 @@ export function Resultado({ analisis, lectura, carta, onVolver }: ResultadoProps
 
   return (
     <div>
+      <div class="resumen">
+        <div class="resumen-item">
+          <span class="resumen-valor">{carta.numeroNombre}</span>
+          <span class="resumen-etiqueta">Número de nombre</span>
+        </div>
+        <div class="resumen-item">
+          <span class="resumen-valor">{carta.caminoDeVida}</span>
+          <span class="resumen-etiqueta">Camino de vida</span>
+        </div>
+        <div class="resumen-item">
+          <span class="resumen-valor">{carta.letraSimbolo}</span>
+          <span class="resumen-etiqueta">Letra hebrea</span>
+        </div>
+        <div class="resumen-item">
+          <span class="resumen-valor resumen-sefira">{NOMBRES_SEFIROT[carta.sefiraClave] ?? carta.sefiraClave}</span>
+          <span class="resumen-etiqueta">Sefirá</span>
+        </div>
+      </div>
+
       {lectura.map((seccion) => (
         <section class="seccion" key={seccion.titulo}>
           <h2>{seccion.titulo}</h2>
@@ -61,23 +80,24 @@ export function Resultado({ analisis, lectura, carta, onVolver }: ResultadoProps
       </div>
 
       <div class="no-imprimir">
-        <button type="button" class="boton-primario" onClick={descargar} disabled={descargando}>
-          {descargando ? 'Generando…' : 'Descargar imagen'}
-        </button>
+        <div class="botones-descarga">
+          <button type="button" class="boton-primario" onClick={descargar} disabled={descargando}>
+            {descargando ? 'Generando…' : 'Descargar imagen'}
+          </button>
+          <button type="button" class="boton-secundario" onClick={descargarPDF}>
+            Descargar todo (PDF)
+          </button>
+        </div>
         {errorDescarga && (
           <p class="error" role="alert">
             {errorDescarga}
           </p>
         )}
-
-        <button type="button" class="boton-secundario" style="margin-top:0.75rem" onClick={descargarPDF}>
-          Descargar todo (PDF)
-        </button>
         <span class="hint" style="display:block;text-align:center;margin-top:0.4rem">
-          Se abre el diálogo de impresión: elige «Guardar como PDF».
+          «Descargar todo» abre el diálogo de impresión: elige «Guardar como PDF».
         </span>
 
-        <button type="button" class="boton-secundario" style="margin-top:0.75rem" onClick={onVolver}>
+        <button type="button" class="boton-volver" onClick={onVolver}>
           Calcular otro nombre
         </button>
       </div>

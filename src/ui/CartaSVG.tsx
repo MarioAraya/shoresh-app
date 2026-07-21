@@ -5,17 +5,30 @@
  */
 import type { DatosCarta } from '../core/carta';
 
-const NODOS: Record<string, { x: number; y: number; nombre: string }> = {
-  keter: { x: 540, y: 250, nombre: 'Keter' },
-  jojma: { x: 740, y: 365, nombre: 'Jojmá' },
-  bina: { x: 340, y: 365, nombre: 'Biná' },
-  jesed: { x: 740, y: 515, nombre: 'Jesed' },
-  gevura: { x: 340, y: 515, nombre: 'Guevurá' },
-  tiferet: { x: 540, y: 595, nombre: 'Tiferet' },
-  netzaj: { x: 740, y: 725, nombre: 'Netzaj' },
-  hod: { x: 340, y: 725, nombre: 'Hod' },
-  yesod: { x: 540, y: 840, nombre: 'Yesod' },
-  maljut: { x: 540, y: 955, nombre: 'Maljut' },
+export const NOMBRES_SEFIROT: Record<string, string> = {
+  keter: 'Keter',
+  jojma: 'Jojmá',
+  bina: 'Biná',
+  jesed: 'Jesed',
+  gevura: 'Guevurá',
+  tiferet: 'Tiferet',
+  netzaj: 'Netzaj',
+  hod: 'Hod',
+  yesod: 'Yesod',
+  maljut: 'Maljut',
+};
+
+const NODOS: Record<string, { x: number; y: number }> = {
+  keter: { x: 540, y: 250 },
+  jojma: { x: 740, y: 365 },
+  bina: { x: 340, y: 365 },
+  jesed: { x: 740, y: 515 },
+  gevura: { x: 340, y: 515 },
+  tiferet: { x: 540, y: 595 },
+  netzaj: { x: 740, y: 725 },
+  hod: { x: 340, y: 725 },
+  yesod: { x: 540, y: 840 },
+  maljut: { x: 540, y: 955 },
 };
 
 const CONEXIONES: [string, string][] = [
@@ -75,11 +88,12 @@ export function CartaSVG({ datos, url = 'shoresh.app' }: CartaSVGProps) {
       aria-label={`Carta de ${datos.nombrePila}: número de nombre ${datos.numeroNombre}, camino de vida ${datos.caminoDeVida}, sefirá ${datos.sefiraClave}`}
     >
       <rect x="0" y="0" width="1080" height="1350" fill="#0b1224" />
+      <rect x="26" y="26" width="1028" height="1298" rx="26" fill="none" stroke="#d4af37" strokeWidth="2.5" opacity="0.45" />
 
-      <text x="540" y="110" textAnchor="middle" fill="#f5f0e6" fontSize="58" fontFamily="system-ui, sans-serif" fontWeight="600">
+      <text x="540" y="112" textAnchor="middle" fill="#f5f0e6" fontSize="60" fontFamily="system-ui, sans-serif" fontWeight="700">
         {datos.nombrePila}
       </text>
-      <text x="540" y="160" textAnchor="middle" fill="#b9c0d6" fontSize="27" fontFamily="system-ui, sans-serif">
+      <text x="540" y="163" textAnchor="middle" fill="#c7cee2" fontSize="28" fontFamily="system-ui, sans-serif" fontWeight="500">
         Número de nombre: {datos.numeroNombre} · Camino de vida: {datos.caminoDeVida}
       </text>
 
@@ -90,8 +104,8 @@ export function CartaSVG({ datos, url = 'shoresh.app' }: CartaSVGProps) {
           y1={NODOS[a].y}
           x2={NODOS[b].x}
           y2={NODOS[b].y}
-          stroke="#263258"
-          strokeWidth="2"
+          stroke="#4a5788"
+          strokeWidth="2.5"
         />
       ))}
 
@@ -99,48 +113,49 @@ export function CartaSVG({ datos, url = 'shoresh.app' }: CartaSVGProps) {
         const destacado = clave === datos.sefiraClave;
         return (
           <g key={clave}>
+            {destacado && <circle cx={nodo.x} cy={nodo.y} r="60" fill="#d4af37" opacity="0.18" />}
             <circle
               cx={nodo.x}
               cy={nodo.y}
-              r={destacado ? 48 : 32}
-              fill={destacado ? '#d4af37' : '#121b34'}
-              stroke={destacado ? '#f5f0e6' : '#3a4770'}
-              strokeWidth={destacado ? 4 : 2}
+              r={destacado ? 48 : 34}
+              fill={destacado ? '#d4af37' : '#1c2b52'}
+              stroke={destacado ? '#f5f0e6' : '#6f7cad'}
+              strokeWidth={destacado ? 4 : 2.5}
             />
             <text
               x={nodo.x}
-              y={nodo.y + 68}
+              y={nodo.y + 70}
               textAnchor="middle"
-              fill={destacado ? '#d4af37' : '#c7cee2'}
-              fontSize="25"
+              fill={destacado ? '#f0c94d' : '#e3e7f5'}
+              fontSize="27"
               fontFamily="system-ui, sans-serif"
-              fontWeight={destacado ? '700' : '500'}
+              fontWeight={destacado ? '700' : '600'}
             >
-              {nodo.nombre}
+              {NOMBRES_SEFIROT[clave]}
             </text>
           </g>
         );
       })}
 
-      <text x="540" y="1050" textAnchor="middle" fill="#d4af37" fontSize="100" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1055" textAnchor="middle" fill="#f0c94d" fontSize="105" fontFamily="system-ui, sans-serif" fontWeight="600">
         {datos.letraSimbolo}
       </text>
 
-      <text x="540" y="1120" textAnchor="middle" fill="#f5f0e6" fontSize="30" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1120" textAnchor="middle" fill="#f5f0e6" fontSize="30" fontFamily="system-ui, sans-serif" fontWeight="500">
         {envolverTexto(datos.frase, 32).map((linea, i) => (
-          <tspan key={i} x="540" dy={i === 0 ? 0 : 40}>
+          <tspan key={i} x="540" dy={i === 0 ? 0 : 42}>
             {linea}
           </tspan>
         ))}
       </text>
 
-      <text x="540" y="1275" textAnchor="middle" fill="#b9c0d6" fontSize="22" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1275" textAnchor="middle" fill="#c7cee2" fontSize="23" fontFamily="system-ui, sans-serif" fontWeight="500">
         {url}
       </text>
-      <text x="540" y="1308" textAnchor="middle" fill="#7d86a3" fontSize="17" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1308" textAnchor="middle" fill="#939cbd" fontSize="17" fontFamily="system-ui, sans-serif">
         Lectura simbólica inspirada en la tradición cabalística.
       </text>
-      <text x="540" y="1332" textAnchor="middle" fill="#7d86a3" fontSize="17" fontFamily="system-ui, sans-serif">
+      <text x="540" y="1332" textAnchor="middle" fill="#939cbd" fontSize="17" fontFamily="system-ui, sans-serif">
         No es doctrina religiosa ni predicción.
       </text>
     </svg>
