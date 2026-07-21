@@ -35,7 +35,17 @@ export function App() {
 
   return (
     <div>
-      <h1>Shoresh</h1>
+      <h1>Shoresh · Guematria y Numerología</h1>
+      {resultado ? (
+        <p class="nombre-resultado">
+          {resultado.analisis.nombre.palabras.map((p) => p.palabra).join(' ')}
+        </p>
+      ) : (
+        <p class="tagline">
+          Descubre el significado numerológico de tu nombre y tu fecha de nacimiento, según la guematria hebrea y la
+          tradición cabalística.
+        </p>
+      )}
       {resultado ? (
         <Resultado
           analisis={resultado.analisis}
