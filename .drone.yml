@@ -1,0 +1,45 @@
+kind: pipeline
+type: docker
+name: frontend
+
+trigger:
+  branch:
+    - main
+  event:
+    - push
+
+dns:
+  - 8.8.8.8
+  - 1.1.1.1
+
+steps:
+  - name: build-and-push
+    image: plugins/docker
+    settings:
+      registry: 192.168.0.103:5000
+      repo: 192.168.0.103:5000/maaya/shoresh
+      insecure: true
+      tags:
+        - latest
+        - ${DRONE_COMMIT_SHA:0:8}
+
+  - name: deploy
+    image: appleboy/drone-ssh
+    settings:
+      host: 192.168.0.104
+      username: maaya
+      key:
+        from_secret: ssh_key
+      script:
+        - docker pull 192.168.0.103:5000/maaya/shoresh:latest
+        - docker stop shoresh || true
+        - docker rm shoresh || true
+        - docker run -d --name shoresh
+            --network traefik-net
+            --restart unless-stopped
+            --label "traefik.enable=true"
+            --label "traefik.http.routers.shoresh.rule=Host(\`shoresh.lab\`)"
+            --label "traefik.http.routers.shoresh.entrypoints=websecure"
+            --label "traefik.http.routers.shoresh.tls=true"
+            --label "traefik.http.services.shoresh.loadbalancer.server.port=80"
+            192.168.0.103:5000/maaya/shoresh:latest

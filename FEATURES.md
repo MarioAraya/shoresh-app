@@ -31,7 +31,10 @@ Estado de features por spec. Fuente de verdad de progreso funcional (complementa
 - [x] Resultado: secciones de lectura + panel "Cómo se calculó" + disclaimer
 - [x] `<CartaSVG>`: árbol sefirótico 10 nodos / 22 conexiones, dibujado por código, formato 1080x1350
 - [x] Descarga PNG (SVG → canvas → PNG, sin dependencias externas)
+- [x] Descarga de PDF completo (`window.print()` + `@media print` compacto, sin la carta ocupando página vacía)
 - [x] Tema oscuro, mobile-first, max-width 640px
+- [x] Grid `.resumen` con 4 tarjetas resumen (número de nombre, camino de vida, letra hebrea, sefirá) arriba de la lectura
+- [x] Textos de `significados.json` reescritos/ampliados con modelo potente offline (más largos y variados, sin costo de IA en runtime)
 - [x] E2E (Playwright): flujo completo formulario → resultado → descarga
 
 ### Documentación
